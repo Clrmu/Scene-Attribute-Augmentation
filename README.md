@@ -3,8 +3,8 @@ This project focuses on expanding scene attributes.
 ## Installation
 
 ```shell
-conda create -n CTRL_D python=3.8
-conda activate CTRL_D
+conda create -n edit_system python=3.8
+conda activate edit_system
 
 # [Optional] install CUDA 11.7
 conda install cuda -c nvidia/label/cuda-11.7.0
