@@ -1,0 +1,1 @@
+CUDA_VISIBLE_DEVICES=3 python ./src/gaussiansplatting/render.py -s ./data/garden -m ./output/3d/garden_shape

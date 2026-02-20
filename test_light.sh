@@ -1,0 +1,1 @@
+CUDA_VISIBLE_DEVICES=3 python ./src/gaussiansplatting/render.py -s ./data/coffee_martini -m ./output/3d/room_light

@@ -1,0 +1,1 @@
+CUDA_VISIBLE_DEVICES=3 python ./src/gaussiansplatting/render.py -s ./data/bonsai -m ./output/3d/bonsai_size --start_t 4 --end_t 29

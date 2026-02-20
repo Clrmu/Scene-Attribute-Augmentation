@@ -1,0 +1,1 @@
+CUDA_VISIBLE_DEVICES=3 python ./src/gaussiansplatting/render.py -s ./data/kitchen -m ./output/3d/dozer_color
